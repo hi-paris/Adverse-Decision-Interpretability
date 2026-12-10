@@ -13,13 +13,6 @@ Current regulatory frameworks emphasize transparency in high-stakes decision-mak
 
 Panel A displays the sequential model-routing system. Panel B illustrates when black-box predictions overturn provisional adverse decisions (bottom-right quadrant) while preserving the inherent interpretability of all final adverse decisions. Panel C illustrates the models' compliance with the Adverse Decision Interpretability principle and the predictive performance gap between the white-box and black-box models, as well as the performance recovered by the hybrid approach (H).
 
-Interestingly, we find that the loan applicants who benefitted from the second-chance mechanism that our framework provides are in general not riskier:
-
-<div align="center">
-<img src="figures/Figure2.png" alt="Default rates across decision regions" width="100%" />
-</div>
-
-In the figure above, each quadrant defines a joint acceptance-rejection region for the white-box (W) and black-box (B) models, reporting empirical default rates across the six datasets.
 
 ## Main Empirical Results
 
@@ -33,6 +26,15 @@ Mean economic cost across six credit-scoring datasets (sample size $n$, $p$ feat
 | [Cobranded](https://www.kaggle.com/datasets/thedevastator/predicting-co-branded-credit-card-defaults-in-re) | 14,505 | 41 | 20.2% | 0.568 | 0.555 | **0.560**† | 63.2% | 87 (3.0%) |
 | [Taiwan Credit](https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients) | 30,000 | 20 | 22.1% | 0.728 | 0.679 | 0.705† | 47.3% | 531 (8.9%) |
 | [HackerEarth50](https://www.hackerearth.com/problem/machine-learning/bank-fears-loanliness/) | 50,000 | 31 | 19.5% | 0.631 | 0.355 | 0.489† | 51.6% | 2,480 (24.8%) |
+
+Interestingly, we find that the loan applicants who benefitted from the second-chance mechanism that our framework provides are in general not riskier:
+
+<div align="center">
+<img src="figures/Figure2.png" alt="Default rates across decision regions" width="100%" />
+</div>
+
+In the figure above, each quadrant defines a joint acceptance-rejection region for the white-box (W) and black-box (B) models, reporting empirical default rates across the six datasets.
+
 
 ## Citation
 
