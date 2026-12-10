@@ -21,7 +21,7 @@ Interestingly, we find that the loan applicants who benefitted from the second-c
 
 In the figure above, each quadrant defines a joint acceptance-rejection region for the white-box (W) and black-box (B) models, reporting empirical default rates across the six datasets.
 
-## Main Results
+## Main Empirical Results
 
 Mean economic cost across six credit-scoring datasets (sample size $n$, $p$ features), evaluated via 10-times-repeated 5-fold cross-validation under a cost ratio of 10. Override counts are computed relative to the test-set population (20% of $n$), averaged over 50 folds and rounded to the nearest integer. **Bold** values denote a *non*-statistically significant difference from TabICL, while $\dagger$ indicates a statistically significant improvement over Logistic Regression. **Recovery** is the percentage of the expected-cost reduction from Logistic Regression to TabICL captured by the Hybrid rule, $100 \times (C_{\text{Logistic}} - C_{\text{Hybrid}}) / (C_{\text{Logistic}} - C_{\text{TabICL}})$.
 
