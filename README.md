@@ -3,6 +3,8 @@
 **Albert Dorador, Christophe Pérignon, Flore Sentenac** (Hi! PARIS and HEC Paris)  
 [![arXiv](https://img.shields.io/badge/arXiv-2612.07865-b31b1b.svg)](https://arxiv.org/abs/2612.07865)
 
+## Overview
+
 Current regulatory frameworks emphasize transparency in high-stakes decision-making. However, recent advances in frontier artificial intelligence have increased the performance cost of relying exclusively on inherently interpretable models. To address this, we introduce **Adverse Decision Interpretability**, the principle that decisions denying access to essential resources or opportunities must be inherently interpretable, whereas favorable decisions need not. This asymmetry reflects the direct threat adverse decisions pose to fundamental rights. We operationalize this principle through a sequential model-routing system in which a black-box model can overturn provisional adverse decisions made by an interpretable model but cannot reverse favorable ones. The system satisfies five core properties supporting regulatory compliance, preserving decision-making coherence, and limiting override risks. On average, it recovers 53.6% of the predictive advantage of the black-box model.
 
 ## A Model-Routing Framework for Adverse Decision Interpretability
