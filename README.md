@@ -38,7 +38,7 @@ Mean economic cost across six credit-scoring datasets (sample size $n$, $p$ feat
 If you find this code or framework useful in your research, please cite our preprint:
 
 ```bibtex
-@misc{dorador2026transparent,
+@misc{DoradorPerignonSentenac2026,
   title         = {Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Use},
   author        = {Dorador, Albert and Pérignon, Christophe and Sentenac, Flore},
   year          = {2026},
