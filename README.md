@@ -12,7 +12,7 @@ Below we provide a visual summary of our proposed model-routing framework for ad
 
 Panel A displays the sequential model-routing system. Panel B illustrates when black-box predictions overturn provisional adverse decisions (bottom-right quadrant) while preserving the inherent interpretability of all final adverse decisions. Panel C illustrates the models' compliance with the Adverse Decision Interpretability principle and the predictive performance gap between the white-box and black-box models, as well as the performance recovered by the hybrid approach (H).
 
-Interestingly, we find that the loan applicants that benefitted from the second-chance mechanism our framework provides are not riskier:
+Interestingly, we find that the loan applicants that benefitted from the second-chance mechanism that our framework provides are in general not riskier:
 
 <div align="center">
 <img src="https://github.com/hi-paris/Adverse-Decision-Interpretability/blob/main/figures/Figure2.png" alt="Default rates across decision regions" width="100%" style="display: block; margin: auto;" />
