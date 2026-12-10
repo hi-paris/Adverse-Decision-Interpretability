@@ -2,6 +2,7 @@
 
 **Albert Dorador, Christophe Pérignon, Flore Sentenac** (Hi! PARIS and HEC Paris)  
 [![arXiv](https://img.shields.io/badge/arXiv-2612.07865-b31b1b.svg)](https://arxiv.org/abs/2612.07865)
+[![License](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg)](LICENSE)
 
 ## Overview
 
