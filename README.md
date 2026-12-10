@@ -33,5 +33,20 @@ Mean economic cost across six credit-scoring datasets (sample size $n$, $p$ feat
 | [Taiwan Credit](https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients) | 30,000 | 20 | 22.1% | 0.728 | 0.679 | 0.705† | 47.3% | 531 (8.9%) |
 | [HackerEarth50](https://www.hackerearth.com/problem/machine-learning/bank-fears-loanliness/) | 50,000 | 31 | 19.5% | 0.631 | 0.355 | 0.489† | 51.6% | 2,480 (24.8%) |
 
+## Citation
+
+If you find this code or framework useful in your research, please cite our preprint:
+
+```bibtex
+@misc{dorador2026transparent,
+  title         = {Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Use},
+  author        = {Dorador, Albert and Pérignon, Christophe and Sentenac, Flore},
+  year          = {2026},
+  eprint        = {2612.07865},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {[https://arxiv.org/abs/2612.07865](https://arxiv.org/abs/2612.07865)}
+}
+```
 
 [Preprint](https://arxiv.org/abs/2612.07865)
