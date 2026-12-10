@@ -1,21 +1,22 @@
 # Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Use
 
-Albert Dorador, Christophe Pérignon, Flore Sentenac (Hi! PARIS and HEC Paris)
+**Albert Dorador, Christophe Pérignon, Flore Sentenac** (Hi! PARIS and HEC Paris)  
+[![arXiv](https://img.shields.io/badge/arXiv-2612.07865-b31b1b.svg)](https://arxiv.org/abs/2612.07865)
 
-Current regulatory frameworks emphasize transparency in high-stakes decision-making. However, recent advances in frontier artificial intelligence have increased the performance cost of relying exclusively on inherently interpretable models. To address this, we introduce Adverse Decision Interpretability, the principle that decisions denying access to essential resources or opportunities must be inherently interpretable, whereas favorable decisions need not. This asymmetry reflects the direct threat adverse decisions pose to fundamental rights. We operationalize this principle through a sequential model-routing system in which a black-box model can overturn provisional adverse decisions made by an interpretable model but cannot reverse favorable ones. The system satisfies five core properties supporting regulatory compliance, preserving decision-making coherence, and limiting override risks. On average, it recovers 53.6\% of the predictive advantage of the black-box model.
+Current regulatory frameworks emphasize transparency in high-stakes decision-making. However, recent advances in frontier artificial intelligence have increased the performance cost of relying exclusively on inherently interpretable models. To address this, we introduce **Adverse Decision Interpretability**, the principle that decisions denying access to essential resources or opportunities must be inherently interpretable, whereas favorable decisions need not. This asymmetry reflects the direct threat adverse decisions pose to fundamental rights. We operationalize this principle through a sequential model-routing system in which a black-box model can overturn provisional adverse decisions made by an interpretable model but cannot reverse favorable ones. The system satisfies five core properties supporting regulatory compliance, preserving decision-making coherence, and limiting override risks. On average, it recovers **53.6%** of the predictive advantage of the black-box model.
 
 ## A Model-Routing Framework for Adverse Decision Interpretability
 
 <div align="center">
-<img src="https://github.com/hi-paris/Adverse-Decision-Interpretability/blob/main/figures/Figure1.png" alt="Model-routing framework for adverse decision interpretability" width="100%" style="display: block; margin: auto;" />
+<img src="figures/Figure1.png" alt="Model-routing framework for adverse decision interpretability" width="100%" />
 </div>
 
 Panel A displays the sequential model-routing system. Panel B illustrates when black-box predictions overturn provisional adverse decisions (bottom-right quadrant) while preserving the inherent interpretability of all final adverse decisions. Panel C illustrates the models' compliance with the Adverse Decision Interpretability principle and the predictive performance gap between the white-box and black-box models, as well as the performance recovered by the hybrid approach (H).
 
-Interestingly, we find that the loan applicants that benefitted from the second-chance mechanism that our framework provides are in general not riskier:
+Interestingly, we find that the loan applicants who benefitted from the second-chance mechanism that our framework provides are in general not riskier:
 
 <div align="center">
-<img src="https://github.com/hi-paris/Adverse-Decision-Interpretability/blob/main/figures/Figure2.png" alt="Default rates across decision regions" width="100%" style="display: block; margin: auto;" />
+<img src="figures/Figure2.png" alt="Default rates across decision regions" width="100%" />
 </div>
 
 In the figure above, each quadrant defines a joint acceptance-rejection region for the white-box (W) and black-box (B) models, reporting empirical default rates across the six datasets.
@@ -40,7 +41,7 @@ If you find this code or framework useful in your research, please cite our prep
 ```bibtex
 @misc{DoradorPerignonSentenac2026,
   title         = {Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Use},
-  author        = {Dorador, Albert and Pérignon, Christophe and Sentenac, Flore},
+  author        = {Dorador, Albert and P{\'e}rignon, Christophe and Sentenac, Flore},
   year          = {2026},
   eprint        = {2612.07865},
   archivePrefix = {arXiv},
@@ -48,5 +49,3 @@ If you find this code or framework useful in your research, please cite our prep
   url           = {[https://arxiv.org/abs/2612.07865](https://arxiv.org/abs/2612.07865)}
 }
 ```
-
-[Preprint](https://arxiv.org/abs/2612.07865)
